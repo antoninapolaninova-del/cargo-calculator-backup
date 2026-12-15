@@ -1,0 +1,6 @@
+{
+  "name": "Cargo Calculator",
+  "description": "Веб-приложение для расчёта себестоимости импортных товаров из Китая в Узбекистан (CNY, USD, UZS, CBM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
